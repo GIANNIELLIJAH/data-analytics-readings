@@ -1,0 +1,92 @@
+{
+  "readingId": "pandas-inspect-filter-reading1",
+  "title": "Look Before You Filter — pandas Inspect & Filter in a Notebook",
+  "timestamp": "2026-12-07T14:21:21.352Z",
+  "persona": {
+    "name": "Bold Wolf",
+    "emoji": "🐺"
+  },
+  "responses": {
+    "qar": "My question for the food bank is why the Family Dairy donation at Westside was logged without a weight_lbs value. I'm assuming the item arrived but wasn't weighed. The risk is undercounting Westside's total dairy pounds.\n"
+  },
+  "done": [
+    "act-flip-vocab",
+    "q-recall-print",
+    "q-recall-center",
+    "q-shape",
+    "q-order",
+    "q-dtype",
+    "q-dup",
+    "q-parens",
+    "q-selectall",
+    "q-summary",
+    "resp-qar"
+  ],
+  "score": {
+    "earned": 7.5,
+    "possible": 12,
+    "pct": 62.5
+  },
+  "scoreDetail": {
+    "q-recall-print": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-recall-center": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-shape": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-order": {
+      "earned": 0,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-dtype": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-dup": {
+      "earned": 0.5,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-amp": {
+      "earned": 0,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-parens": {
+      "earned": 0.5,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-selectall": {
+      "earned": 0,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-summary": {
+      "earned": 0.5,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "resp-qar": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "response"
+    },
+    "act-flip-vocab": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "activity"
+    }
+  }
+}
