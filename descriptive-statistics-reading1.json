@@ -1,0 +1,87 @@
+{
+  "readingId": "descriptive-statistics-reading1",
+  "title": "The Loudest Number in the Room — Descriptive Statistics & Reading Distributions",
+  "timestamp": "2026-12-09T03:55:24.546Z",
+  "persona": {
+    "name": "Bold Wolf",
+    "emoji": "🐺"
+  },
+  "responses": {
+    "teachback": "Simply put, the standard deviation tells you how spread out the gifts are from the average. The spread is large because the average is $1,490.71; if ten gifts are between $40 and $50, and one company gives a $5,000 gift, then this would increase the average."
+  },
+  "done": [
+    "q-recall-total",
+    "q-recall-middle",
+    "q-center",
+    "q-typical",
+    "q-flag",
+    "act-flip-vocab",
+    "act-drag-sort",
+    "q-median-typed",
+    "q-ai",
+    "q-summary",
+    "resp-teachback"
+  ],
+  "score": {
+    "earned": 9,
+    "possible": 11,
+    "pct": 81.8
+  },
+  "scoreDetail": {
+    "q-recall-total": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-recall-middle": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-center": {
+      "earned": 0,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-typical": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-flag": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-median-typed": {
+      "earned": 0,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-ai": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "act-drag-sort": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "activity"
+    },
+    "q-summary": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "resp-teachback": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "response"
+    },
+    "act-flip-vocab": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "activity"
+    }
+  }
+}
