@@ -1,0 +1,84 @@
+{
+  "readingId": "chart-best-practices-reading1",
+  "title": "Real Numbers, Wrong Story",
+  "timestamp": "2026-12-14T16:41:17.941Z",
+  "persona": {
+    "name": "Bold Wolf",
+    "emoji": "🐺"
+  },
+  "responses": {
+    "strategy": "Before I start I check, "
+  },
+  "done": [
+    "act-flip-vocab",
+    "q-recall-type",
+    "q-recall-q1",
+    "q-bars",
+    "q-fliers",
+    "q-disclose",
+    "q-color",
+    "q-summary"
+  ],
+  "score": {
+    "earned": 6.5,
+    "possible": 11,
+    "pct": 59.1
+  },
+  "scoreDetail": {
+    "q-recall-type": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-recall-q1": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-bars": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-ylim": {
+      "earned": 0,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-fliers": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-disclose": {
+      "earned": 0.5,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-color": {
+      "earned": 0,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-selectall": {
+      "earned": 0,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-summary": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "resp-strategy": {
+      "earned": 0,
+      "possible": 1,
+      "kind": "response"
+    },
+    "act-flip-vocab": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "activity"
+    }
+  }
+}
