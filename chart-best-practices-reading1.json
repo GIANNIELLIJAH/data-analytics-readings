@@ -1,13 +1,13 @@
 {
   "readingId": "chart-best-practices-reading1",
   "title": "Real Numbers, Wrong Story",
-  "timestamp": "2026-12-14T16:41:17.941Z",
+  "timestamp": "2026-12-16T19:33:20.915Z",
   "persona": {
     "name": "Bold Wolf",
     "emoji": "🐺"
   },
   "responses": {
-    "strategy": "Before I start I check, "
+    "strategy": "Before I start I check, the list within to see the max's and the y-axis that is being displayed within the data chart, I would write since the outliers bring down or up the mean average depending on the data chart."
   },
   "done": [
     "act-flip-vocab",
@@ -17,12 +17,14 @@
     "q-fliers",
     "q-disclose",
     "q-color",
-    "q-summary"
+    "q-summary",
+    "q-selectall",
+    "resp-strategy"
   ],
   "score": {
-    "earned": 6.5,
+    "earned": 8.5,
     "possible": 11,
-    "pct": 59.1
+    "pct": 77.3
   },
   "scoreDetail": {
     "q-recall-type": {
@@ -56,7 +58,7 @@
       "kind": "quiz"
     },
     "q-color": {
-      "earned": 0,
+      "earned": 1,
       "possible": 1,
       "kind": "quiz"
     },
@@ -71,7 +73,7 @@
       "kind": "quiz"
     },
     "resp-strategy": {
-      "earned": 0,
+      "earned": 1,
       "possible": 1,
       "kind": "response"
     },
